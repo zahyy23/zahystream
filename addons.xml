@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addons>
+<addon id="plugin.video.prehrajto"
+version="2.0.5.30"
+name="ZahyStream"
+provider-name="WrightDerby">
+    <requires>
+        <import addon="xbmc.python" version="3.0.0" />
+        <import addon="script.module.requests" version="2.22.0"/>
+        <import addon="script.module.beautifulsoup4" version="4.6.2"/>
+    </requires>
+    <extension point="xbmc.python.pluginsource" library="main.py">
+        <provides>video</provides>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="cs">ZahyStream – filmy a seriály z prehraj.to</summary>
+        <description lang="cs">Zadejte svůj účet v nastavení doplňku (Konfigurovat) a využívejte služby webu prehraj.to. Pro plné využití doplňku je potřeba premium účet. Zaregistrovat se můžete přes tento odkaz -- https://shorturl.at/3kTcF</description>
+        <website>https://shorturl.at/3kTcF</website>
+        <assets>
+            <icon>icon.png</icon>
+            <fanart>fanart.jpg</fanart>
+        </assets>
+    </extension>
+</addon>
+
+<addon id="repository.zahystream" name="ZahyStream repozitář" version="1.0.0" provider-name="ZahyStream">
+    <extension point="xbmc.addon.repository" name="ZahyStream repozitář">
+        <dir>
+            <info compressed="false">https://zahyy23.github.io/zahystream/addons.xml</info>
+            <checksum>https://zahyy23.github.io/zahystream/addons.xml.md5</checksum>
+            <datadir zip="true">https://zahyy23.github.io/zahystream/</datadir>
+        </dir>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="cs">Repozitář doplňku ZahyStream</summary>
+        <description lang="cs">Instaluje a automaticky aktualizuje doplněk ZahyStream.</description>
+        <platform>all</platform>
+        <assets>
+            <icon>icon.png</icon>
+        </assets>
+    </extension>
+</addon>
+</addons>
