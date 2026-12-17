@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <addons>
 <addon id="plugin.video.prehrajto"
-version="2.0.5.30"
+version="2.0.5.31"
 name="ZahyStream"
 provider-name="WrightDerby">
     <requires>
